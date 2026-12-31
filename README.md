@@ -76,10 +76,13 @@ Tek tıkla veya global kısayolla açık masaüstü uygulamalarını, yüklü we
 - **Düşük Kaynak Tüketimi:** Boşta sistem tepsisinde ~7–14 MB bellek kullanımı, 64 öğeli ikon önbelleği, pencere kapandığında bellek kırpma ve 1 MB sınırlı hata günlüğü.
 
 ## İndirme ve Kurulum
-- **Taşınabilir Sürüm (`DeskFreeze-Portable-1.0.0-x64.zip`):** [GitHub Releases](https://github.com/muhammed-eren-yakut/DeskFreeze/releases) sayfasından indirin. Kurulum gerektirmez ve **.NET çalışma zamanı kurulu olmayan** Windows 10/11 (x64) bilgisayarlarda doğrudan çalışır. ZIP arşivini bir klasöre çıkarıp `DeskFreeze.exe` dosyasını çalıştırmanız yeterlidir.
-- **İsteğe Bağlı Kurulum Sihirbazı (`installer/DeskFreeze.iss`):** Kendi Windows kurulum sihirbazınızı üretmek isterseniz proje içindeki [installer/DeskFreeze.iss](installer/DeskFreeze.iss) betiğini Inno Setup 6 (`ISCC.exe`) ile derleyebilirsiniz.
+[GitHub Releases](https://github.com/muhammed-eren-yakut/DeskFreeze/releases) sayfasından iki dağıtım seçeneğinden birini indirebilirsiniz (ikisi de **.NET kurulu olmayan** Windows 10/11 x64 bilgisayarlarda doğrudan çalışır):
+
+- **Kurulum Sihirbazı (`DeskFreeze-Setup-1.0.0-x64.exe`) — Önerilen:** Standart kurulum/kaldırma, çalışan sürümden temiz yükseltme ve isteğe bağlı masaüstü / Windows başlangıç (`--minimized`) kısayolları sunar.
+- **Taşınabilir Sürüm (`DeskFreeze-Portable-1.0.0-x64.zip`):** Kurulum gerektirmez; ZIP arşivini bir klasöre çıkarıp `DeskFreeze.exe` dosyasını çalıştırmanız yeterlidir.
 - İndirme sonrası bütünlük doğrulaması için `SHA256SUMS.txt` dosyasını kullanabilirsiniz:
   ```powershell
+  Get-FileHash .\DeskFreeze-Setup-1.0.0-x64.exe -Algorithm SHA256
   Get-FileHash .\DeskFreeze-Portable-1.0.0-x64.zip -Algorithm SHA256
   ```
 
