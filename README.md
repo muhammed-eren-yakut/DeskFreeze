@@ -18,41 +18,45 @@
 <table>
   <tr>
     <td align="center">
-      <strong>Kayıtlı Snapshotlar</strong><br />
-      <img src="docs/screenshots/saved-snapshots.png" alt="DeskFreeze Kayıtlı Snapshotlar" width="100%" />
+      <strong>Karanlık Mod</strong><br />
+      <img src="docs/screenshots/apps-tab.png" alt="DeskFreeze Karanlık Mod" width="100%" />
     </td>
     <td align="center">
-      <strong>Uygulamalar &amp; PWA'lar</strong><br />
-      <img src="docs/screenshots/apps-tab.png" alt="DeskFreeze Uygulamalar ve PWA'lar" width="100%" />
+      <strong>Açık Mod</strong><br />
+      <img src="docs/screenshots/apps-tab-light.png" alt="DeskFreeze Açık Mod" width="100%" />
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>Diğer Arayüzler: Klasörler · Web Siteleri · Not &amp; Dosyalar · Sistem Tepsisi Paneli</strong></summary>
+<summary><strong>Diğer Arayüzler: Kayıtlı Snapshotlar · Klasörler · Web Siteleri · Not &amp; Dosyalar · Sistem Tepsisi Paneli</strong></summary>
 <br />
 <table>
   <tr>
     <td align="center">
-      <strong>Klasörler</strong><br />
-      <img src="docs/screenshots/folders-tab.png" alt="DeskFreeze Klasörler" width="100%" />
+      <strong>Kayıtlı Snapshotlar</strong><br />
+      <img src="docs/screenshots/saved-snapshots.png" alt="DeskFreeze Kayıtlı Snapshotlar" width="100%" />
     </td>
     <td align="center">
-      <strong>Web Siteleri</strong><br />
-      <img src="docs/screenshots/websites-tab.png" alt="DeskFreeze Web Siteleri" width="100%" />
+      <strong>Klasörler</strong><br />
+      <img src="docs/screenshots/folders-tab.png" alt="DeskFreeze Klasörler" width="100%" />
     </td>
   </tr>
   <tr>
     <td align="center">
+      <strong>Web Siteleri</strong><br />
+      <img src="docs/screenshots/websites-tab.png" alt="DeskFreeze Web Siteleri" width="100%" />
+    </td>
+    <td align="center">
       <strong>Not &amp; Dosyalar</strong><br />
       <img src="docs/screenshots/notes-files-tab.png" alt="DeskFreeze Not ve Dosyalar" width="100%" />
     </td>
-    <td align="center">
-      <strong>Sistem Tepsisi Açılır Paneli</strong><br />
-      <img src="docs/screenshots/tray-flyout.png" alt="DeskFreeze Sistem Tepsisi Açılır Paneli" width="360" />
-    </td>
   </tr>
 </table>
+<p align="center">
+  <strong>Sistem Tepsisi Açılır Paneli (Tray Flyout)</strong><br />
+  <img src="docs/screenshots/tray-flyout.png" alt="DeskFreeze Sistem Tepsisi Açılır Paneli" width="380" />
+</p>
 </details>
 
 ---
