@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Version>1.0.0</Version>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>Assets\deskfreeze.ico</ApplicationIcon>
+    <DefaultItemExcludes>$(DefaultItemExcludes);DeskFreeze.Tests\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+    <EmbeddedResource Include="Assets\deskfreeze.ico" LogicalName="DeskFreeze.Assets.deskfreeze.ico" />
+    <InternalsVisibleTo Include="DeskFreeze.Tests" />
+  </ItemGroup>
+
+</Project>

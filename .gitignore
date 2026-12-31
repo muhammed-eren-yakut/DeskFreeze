@@ -1,0 +1,26 @@
+# Build & publish outputs
+bin/
+obj/
+publish/
+release/
+
+# IDE & user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Test & coverage outputs
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# OS & temporary files
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log
